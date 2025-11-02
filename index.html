@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liyabyte Software Company</title>
+  <style>
+    :root {
+      --bg-light: #f9f9f9;
+      --text-light: #222;
+      --bg-dark: #121212;
+      --text-dark: #eee;
+      --accent: #28a745; /* changed to green */
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--bg-light);
+      color: var(--text-light);
+      transition: background 0.3s, color 0.3s;
+    }
+    header {
+      background: var(--accent);
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 1rem;
+      font-weight: 500;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    .hero {
+      text-align: center;
+      padding: 4rem 1rem;
+      background: linear-gradient(to right, #28a745, #218838); /* green gradient */
+      color: white;
+    }
+    .hero h2 { font-size: 2rem; }
+    .hero p { font-size: 1.1rem; }
+
+    section { padding: 3rem 1rem; max-width: 900px; margin: auto; }
+    h2 { text-align: center; color: var(--accent); }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .service {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 1rem;
+      background: white;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .service:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+    }
+
+    .dark-mode {
+      background: var(--bg-dark);
+      color: var(--text-dark);
+    }
+    .dark-mode .service { background: #1e1e1e; border-color: #444; }
+    .dark-mode footer { background: #000; }
+    .dark-toggle {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+      padding: 0.3rem 0.8rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .contact-info {
+      text-align: center;
+      font-size: 1rem;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Liyabyte Software Company</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button class="dark-toggle" onclick="toggleDark()">🌙 / ☀️</button>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>Building Innovative Digital Solutions</h2>
+    <p>We craft modern software and apps that help your business grow.</p>
+  </div>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center;max-width:700px;margin:auto;">Liyabyte Software Company is a passionate team of developers and designers dedicated to delivering innovative and reliable digital solutions. We believe in quality, creativity, and collaboration to bring ideas to life through modern technology.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service"><h3>Web Development</h3><p>Modern, secure, and scalable websites built with the latest technologies.</p></div>
+      <div class="service"><h3>Mobile Apps</h3><p>Android and iOS applications designed for performance and usability.</p></div>
+      <div class="service"><h3>UI/UX Design</h3><p>Creative, user-friendly interfaces that make your brand stand out.</p></div>
+      <div class="service"><h3>Maintenance</h3><p>Reliable post-launch support and updates to keep your systems running smoothly.</p></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Recent Projects</h2>
+    <p style="text-align:center;">(You can add your project screenshots or links here)</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      <p>Email: <a href="mailto:liyabyte@gmail.com">liyabyte@gmail.com</a></p>
+      <p>Phone: +8801855683819</p>
+      <p>Location: Bangladesh</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Liyabyte Software Company. All rights reserved.
+  </footer>
+
+  <script>
+    function toggleDark() {
+      document.body.classList.toggle('dark-mode');
+    }
+  </script>
+</body>
+</html>
